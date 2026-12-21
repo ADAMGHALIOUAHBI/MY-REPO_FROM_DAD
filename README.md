@@ -56,5 +56,3 @@ With love,
 *Behind every line of code is a father's dream. Behind every dream is a family. And behind my journey is my reason to never give up.*
 
 **For Adam Ghali. For Noa. For their tomorrow. Always.** ❤️🚀
-
-
